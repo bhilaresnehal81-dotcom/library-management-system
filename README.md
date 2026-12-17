@@ -10,5 +10,12 @@ mobile-based library management system
 4.Student 4- database Developer
 
 ## Project Description
+The library management RestAPI is a backend application that allows different applications to manage library information through HTTP requests.
+
+## Project Features 
+- Student registartion
+- Student login
+- Student dashboard
+- Student Home
 
 
